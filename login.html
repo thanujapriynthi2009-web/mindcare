@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="login-page">
+
+    <header class="login-header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">+</span>
+            MindCare
+        </a>
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </header>
+
+    <main class="login-main">
+
+        <div class="login-heading">
+            <span class="section-label">WELCOME TO MINDCARE</span>
+            <h1>Your wellbeing journey <span>starts here.</span></h1>
+            <p>Choose your account type to continue.</p>
+        </div>
+
+        <div class="login-type-grid">
+
+            <a href="#patient-login" class="login-type-card">
+                <div class="login-type-icon">💜</div>
+                <h2>Patient Login</h2>
+                <p>Access your account, support services and wellness resources.</p>
+                <span>Continue as Patient →</span>
+            </a>
+
+            <a href="#doctor-login" class="login-type-card">
+                <div class="login-type-icon">🩺</div>
+                <h2>Doctor Login</h2>
+                <p>Access your professional account and patient support dashboard.</p>
+                <span>Continue as Doctor →</span>
+            </a>
+
+        </div>
+
+        <div class="login-forms">
+
+            <!-- PATIENT LOGIN -->
+            <section class="login-form-card" id="patient-login">
+                <div class="form-heading">
+                    <span class="section-label">PATIENT ACCOUNT</span>
+                    <h2>Welcome back!</h2>
+                    <p>Log in to your MindCare patient account.</p>
+                </div>
+
+                <form action="#" method="post">
+                    <label for="patient-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="patient-email"
+                        name="patient_email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required>
+
+                    <label for="patient-password">Password</label>
+                    <input
+                        type="password"
+                        id="patient-password"
+                        name="patient_password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required>
+
+                    <div class="form-options">
+                        <label class="remember-label">
+                            <input type="checkbox" name="remember">
+                            Remember me
+                        </label>
+                        <a href="#patient-login">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="primary-btn form-submit">
+                        Login as Patient
+                    </button>
+                </form>
+
+                <p class="register-text">
+                    Don't have an account?
+                    <a href="#patient-register">Create an account</a>
+                </p>
+            </section>
+
+            <!-- DOCTOR LOGIN -->
+            <section class="login-form-card" id="doctor-login">
+                <div class="form-heading">
+                    <span class="section-label">PROFESSIONAL ACCOUNT</span>
+                    <h2>Doctor Portal</h2>
+                    <p>Log in to your verified professional account.</p>
+                </div>
+
+                <form action="#" method="post">
+                    <label for="doctor-email">Professional Email</label>
+                    <input
+                        type="email"
+                        id="doctor-email"
+                        name="doctor_email"
+                        placeholder="Enter your professional email"
+                        autocomplete="username"
+                        required>
+
+                    <label for="doctor-password">Password</label>
+                    <input
+                        type="password"
+                        id="doctor-password"
+                        name="doctor_password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required>
+
+                    <div class="form-options">
+                        <label class="remember-label">
+                            <input type="checkbox" name="doctor_remember">
+                            Remember me
+                        </label>
+                        <a href="#doctor-login">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="primary-btn form-submit">
+                        Login as Doctor
+                    </button>
+                </form>
+
+                <p class="register-text">
+                    Are you a new professional?
+                    <a href="#doctor-register">Request registration</a>
+                </p>
+
+                <p class="verification-note">
+                    Doctor accounts must be verified and approved by
+                    the MindCare administrator before access is granted.
+                </p>
+            </section>
+
+        </div>
+
+        <div class="login-footer">
+            <p>© 2026 MindCare. All rights reserved.</p>
+            <a href="index.html">Return to Homepage</a>
+        </div>
+
+    </main>
+
+</body>
+</html>
